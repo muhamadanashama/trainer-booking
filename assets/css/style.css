@@ -1,0 +1,1098 @@
+/* --- Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700;800&display=swap');
+
+/* --- CSS Variables (ชุดสีหลัก) --- */
+:root {
+    --primary-color: #007bff;
+    --primary-hover: #0056b3;
+    --secondary-color: #1de9b6;
+    --secondary-hover: #00bfa5;
+    --text-dark: #212529;
+    --text-light: #6c757d;
+    --background-light: #ffffff;
+    --background-grey: #f8f9fa;
+    --border-color: #dee2e6;
+}
+
+/* --- Global Styles --- */
+body {
+    font-family: 'Kanit', sans-serif;
+    margin: 0;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: var(--text-dark);
+}
+
+/* --- Header & Navbar --- */
+/* --- Header & Navbar --- */
+/* --- Header & Navbar --- */
+.main-header {
+    background-color: var(--background-light);
+    padding: 15px 0;
+    position: sticky; /* ทำให้เมนูบาร์เลื่อนตามหน้าจอ */
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; /* <-- คำสั่งสำคัญที่ผลักให้ไปอยู่คนละฝั่ง */
+    align-items: center;
+}
+
+.brand {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* ระยะห่างระหว่างปุ่ม */
+}
+
+.nav-right a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    white-space: nowrap; /* ป้องกันข้อความตกบรรทัด */
+}
+
+/* (โค้ด .nav-button-primary, .nav-button-secondary เดิม) */
+
+.nav-button-primary, .nav-button-secondary {
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.nav-button-primary {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+.nav-button-primary:hover { background-color: var(--primary-hover); }
+.nav-button-secondary {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+.nav-button-secondary:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background-color: var(--background-grey);
+    padding-top: 150px;
+    padding-bottom: 80px;
+}
+.hero-container { display: flex; align-items: center; gap: 40px; }
+.hero-content { flex: 1; }
+.hero-image-container {
+    flex: 1;
+    height: 450px;
+    border-radius: 20px;
+    background-image: url('https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+    background-position: center;
+}
+.hero-title { font-size: 3.2em; font-weight: 800; line-height: 1.2; margin-bottom: 20px; }
+.hero-subtitle { font-size: 1.2em; color: var(--text-light); margin-bottom: 30px; line-height: 1.6; }
+
+/* --- Hero Search Form --- */
+.hero-search-form {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+.hero-search-form .form-group { flex: 1; display: flex; align-items: center; border-right: 1px solid var(--border-color); padding: 0 15px; }
+.hero-search-form .form-group:last-of-type { border-right: none; }
+.hero-search-form i { color: var(--text-light); margin-right: 10px; font-size: 1.2em; }
+.hero-search-form input, .hero-search-form select {
+    border: none; outline: none; width: 100%; font-size: 1em;
+    font-family: 'Kanit', sans-serif; background: none;
+}
+.hero-search-form .hero-button {
+    background-color: var(--secondary-color);
+    color: #fff;
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.hero-search-form .hero-button:hover { background-color: var(--secondary-hover); }
+
+/* --- Features Section --- */
+.features-section-alt { padding: 60px 0; background-color: var(--background-light); }
+.features-grid-alt { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: center; }
+.feature-card-alt { padding: 20px; }
+.feature-card-alt .feature-icon { font-size: 3em; color: var(--secondary-color); margin-bottom: 20px; }
+.feature-card-alt h3 { font-size: 1.3em; margin-bottom: 10px; }
+.feature-card-alt p { color: var(--text-light); line-height: 1.6; }
+
+/* --- How It Works Section --- */
+.how-it-works-section { padding: 80px 0; background-color: var(--background-grey); }
+.steps-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; text-align: center; }
+.step-card {
+    background-color: var(--background-light); padding: 40px 30px; border-radius: 12px;
+    border-top: 4px solid var(--primary-color); box-shadow: 0 4px 25px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.step-card:hover { transform: translateY(-10px); box-shadow: 0 8px 35px rgba(0, 0, 0, 0.1); }
+.step-icon-wrapper { font-size: 3em; color: var(--primary-color); margin-bottom: 25px; display: inline-block; }
+.step-card h3 { font-size: 1.5em; font-weight: 700; margin-bottom: 15px; }
+.step-card p { color: var(--text-light); line-height: 1.7; }
+
+/* --- Stats Section --- */
+.stats-section { background: linear-gradient(45deg, #34495e, #2c3e50); color: #fff; padding: 80px 0; }
+.stats-container { display: flex; justify-content: space-around; text-align: center; flex-wrap: wrap; }
+.stat-item { padding: 20px; }
+.stat-icon { font-size: 3em; margin-bottom: 15px; opacity: 0.8; }
+.stat-item h3.counter { font-size: 3.8em; font-weight: 700; margin: 0; }
+.stat-item p { font-size: 1.1em; opacity: 0.8; margin-top: 5px; font-weight: 300; }
+
+/* --- Featured Trainers & Search Result Page --- */
+.featured-trainers-section, .trainer-grid-section { padding: 80px 0; background-color: var(--background-grey); }
+.trainer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.trainer-card {
+    background-color: var(--background-light); border-radius: 12px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden; display: flex; flex-direction: column; transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.trainer-card:hover { transform: translateY(-8px) scale(1.03); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); }
+.trainer-card-image-wrapper { height: 250px; }
+.trainer-card-image { width: 100%; height: 100%; object-fit: cover; }
+.trainer-card-content { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; }
+.trainer-card-name { font-size: 1.3em; font-weight: 700; margin: 0 0 5px 0; }
+.trainer-card-specialty { font-size: 0.9em; color: var(--text-light); margin-bottom: 15px; }
+.trainer-card-button {
+    display: block; width: 100%; background-color: var(--primary-color);
+    color: #fff; padding: 12px; border-radius: 8px; text-decoration: none;
+    text-align: center; font-weight: 500; margin-top: auto;
+    transition: background-color 0.3s ease;
+}
+.trainer-card-button:hover { background-color: var(--primary-hover); }
+
+/* --- Testimonials Section --- */
+.testimonials-section { padding: 80px 0; background-color: var(--background-light); }
+.testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+.testimonial-card {
+    background-color: var(--background-grey); padding: 30px; border-radius: 12px;
+    border-left: 5px solid var(--secondary-color);
+}
+.testimonial-stars { color: #ffc107; margin-bottom: 15px; font-size: 1.2em; }
+.testimonial-quote { font-size: 1.1em; line-height: 1.7; font-style: italic; }
+.testimonial-author { display: flex; align-items: center; margin-top: 20px; }
+.testimonial-author img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; margin-right: 15px; }
+.testimonial-author span { font-weight: 700; }
+
+/* --- Blog Section --- */
+.blog-section { padding: 80px 0; background-color: var(--background-grey); }
+.articles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+.article-card {
+    background-color: var(--background-light); border-radius: 12px; box-shadow: 0 4px 25px rgba(0,0,0,0.07);
+    overflow: hidden; text-decoration: none; color: var(--text-dark);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.article-card:hover { transform: translateY(-8px); box-shadow: 0 8px 35px rgba(0,0,0,0.12); }
+.article-image { height: 200px; background-size: cover; background-position: center; }
+.article-content { padding: 25px; }
+.article-content h3 { font-size: 1.3em; margin: 0 0 10px 0; }
+.article-content p { color: var(--text-light); line-height: 1.6; margin-bottom: 15px; }
+.read-more { font-weight: 700; color: var(--primary-color); }
+.article-card:hover .read-more i { transform: translateX(5px); }
+.read-more i { transition: transform 0.3s ease; }
+
+/* --- CTA & Footer --- */
+.cta-section { padding: 80px 0; background-color: var(--primary-color); color: #fff; text-align: center; }
+.cta-section h2 { font-size: 2.8em; font-weight: 700; margin: 0 0 10px 0; }
+.cta-section p { font-size: 1.2em; margin-bottom: 30px; opacity: 0.9; }
+.main-footer { padding: 30px 0; background-color: #2c3e50; color: #ecf0f1; text-align: center; }
+.main-footer {
+    background-color: #2c3e50;
+    color: #bdc3c7;
+    padding: 60px 0 0 0;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+.footer-column h4 {
+    font-size: 1.2em;
+    color: #fff;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.footer-column p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-column ul li {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.footer-column ul a {
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: color 0.2s ease, padding-left 0.2s ease;
+}
+.footer-column ul a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+.social-links a {
+    color: #bdc3c7; font-size: 1.2em; margin-right: 15px;
+    transition: color 0.2s ease;
+}
+.social-links a:hover { color: var(--secondary-color); }
+.footer-bottom {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #34495e;
+    font-size: 0.9em;
+}
+
+/* --- Form & Other Generic Styles --- */
+.form-container {
+    max-width: 450px; margin: 60px auto; padding: 30px;
+    background: #fff; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.form-container input, .form-container select, .form-container textarea {
+    width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd;
+    border-radius: 5px; box-sizing: border-box; font-family: 'Kanit', sans-serif;
+}
+.form-container button {
+    width: 100%; padding: 12px; background-color: var(--secondary-color);
+    color: white; border: none; border-radius: 5px; cursor: pointer;
+    font-size: 16px; font-weight: 500;
+}
+.error { color: #dc3545; background-color: #f8d7da; padding: 10px; border-radius: 5px; margin-bottom: 15px; text-align: center; }
+.success { color: #155724; background-color: #d4edda; padding: 10px; border-radius: 5px; margin-bottom: 15px; text-align: center; }
+
+/* --- Login/Register Page Styles --- */
+.form-page-body-alt {
+    background-color: #e9ebee;
+    font-family: 'Kanit', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.login-container { max-width: 450px; width: 100%; text-align: center; }
+.login-title { font-size: 2.5em; font-weight: 700; color: #333; margin-bottom: 20px; }
+.login-form-wrapper { background-color: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+.login-subtitle { font-size: 1.2em; color: #666; margin-top: 0; margin-bottom: 30px; }
+.input-group { position: relative; margin-bottom: 20px; }
+.input-group input { width: 100%; padding: 15px 45px 15px 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 1em; box-sizing: border-box; }
+.input-icon { position: absolute; top: 50%; right: 15px; transform: translateY(-50%); color: #aaa; }
+.login-button {
+    width: 100%; padding: 15px; border: none; border-radius: 8px; background-color: #d9534f;
+    color: #fff; font-size: 1.2em; font-weight: 500; cursor: pointer; transition: background-color 0.3s ease;
+}
+.login-button:hover { background-color: #c9302c; }
+.separator { margin: 25px 0; color: #aaa; font-weight: 500; }
+.extra-links { display: flex; justify-content: space-between; }
+.extra-links a { text-decoration: none; font-weight: 500; }
+
+/* --- Customer Dashboard --- */
+.customer-dashboard-container { background-color: var(--background-grey); padding: 40px 0; }
+/* (You can add customer dashboard specific styles here) */
+
+/* --- Admin/Trainer Pages --- */
+.admin-container { max-width: 960px; margin: 40px auto; }
+/* (You can add admin/trainer specific styles here) */
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+    .dashboard-grid { grid-template-columns: 1fr; }
+    .dashboard-sidebar { margin-top: 30px; }
+}
+
+@media (max-width: 768px) {
+    .hero-container { flex-direction: column; text-align: center; }
+    .hero-search-form { flex-direction: column; align-items: stretch; border-radius: 12px; }
+    .hero-search-form .form-group { border-right: none; border-bottom: 1px solid var(--border-color); }
+    .steps-container, .stats-container { flex-direction: column; gap: 40px; }
+    .quick-actions { grid-template-columns: 1fr; }
+    .nav-right span, .nav-right a:not(.nav-button-primary):not(.nav-button-secondary) { display: none; }
+    .section-title, .cta-section h2, .hero-title { font-size: 2.2em; }
+}
+/* --- Search Page Form Container Styles --- */
+
+.search-form-container {
+    background-color: var(--background-grey);
+    padding: 120px 20px 60px 20px; /* เพิ่ม padding ด้านบนให้เยอะขึ้น */
+    text-align: center;
+}
+
+.search-title {
+    font-size: 2.8em;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.advanced-search-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 50px; /* ทำให้ขอบมนมากๆ */
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--border-color);
+}
+
+.advanced-search-form .form-group {
+    flex: 1; /* ทำให้ input และ select ขยายเต็มพื้นที่ */
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+}
+
+/* ตีเส้นคั่นระหว่างช่อง */
+.advanced-search-form .form-group:not(:last-of-type) {
+    border-right: 1px solid var(--border-color);
+}
+
+.advanced-search-form i {
+    color: var(--text-light);
+    margin-right: 15px;
+    font-size: 1.2em;
+}
+
+.advanced-search-form input,
+.advanced-search-form select {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 1em;
+    font-family: 'Kanit', sans-serif;
+    background: none;
+    padding: 10px 0;
+}
+
+.advanced-search-form .search-button {
+    background-color: var(--primary-color); /* เปลี่ยนเป็นสีน้ำเงินหลัก */
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 35px;
+    font-size: 1.1em;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    flex-shrink: 0; /* ไม่ให้ปุ่มหดตัว */
+}
+
+.advanced-search-form .search-button:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Responsive Design for the form */
+@media (max-width: 768px) {
+    .advanced-search-form {
+        flex-direction: column;
+        border-radius: 12px; /* ในจอเล็กให้มนน้อยลง */
+        padding: 20px;
+        align-items: stretch; /* ยืดเต็มความกว้าง */
+    }
+    .advanced-search-form .form-group {
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        padding: 10px 0;
+    }
+    .advanced-search-form .form-group:last-of-type {
+        border-bottom: none;
+    }
+    .advanced-search-form .search-button {
+        margin-top: 15px;
+    }
+}
+/* --- Compact Hero Search Form --- */
+.hero-search-form.compact {
+    display: flex;
+    justify-content: center; /* จัดให้อยู่กึ่งกลาง */
+    padding: 0; /* ลบ padding ออก */
+    background: none; /* ลบพื้นหลังออก */
+    box-shadow: none; /* ลบเงาออก */
+    border: none; /* ลบขอบออก */
+}
+
+.hero-search-form.compact .hero-button.large {
+    font-size: 1.3em; /* เพิ่มขนาดตัวอักษร */
+    padding: 15px 40px; /* เพิ่ม padding ให้ปุ่มใหญ่ขึ้น */
+    border-radius: 50px; /* ทำให้ปุ่มมนขึ้น */
+}
+
+/* ปรับ responsive */
+@media (max-width: 768px) {
+    .hero-search-form.compact .hero-button.large {
+        font-size: 1.1em;
+        padding: 12px 30px;
+    }
+}
+/* --- Edit Profile Form Styles --- */
+.edit-profile-form h3 {
+    font-size: 1.5em;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.edit-profile-form label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+.edit-profile-form input,
+.edit-profile-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1em;
+    font-family: 'Kanit', sans-serif;
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.form-actions .btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    color: #fff;
+}
+.btn-primary:hover {
+    background-color: var(--secondary-hover);
+}
+
+.btn-secondary {
+    background-color: #e9ecef;
+    color: var(--text-light);
+    border: 1px solid var(--border-color);
+}
+.btn-secondary:hover {
+    background-color: #dee2e6;
+}
+/* --- Centered Form Page Style --- */
+.page-container {
+    padding-top: 120px; /* เพิ่มระยะห่างจาก Navbar ด้านบน */
+    padding-bottom: 60px;
+    background-color: var(--background-grey);
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* ปรับขนาด form-container ให้เล็กลงและอยู่ตรงกลาง */
+.form-container.centered {
+    max-width: 760px; /* กำหนดความกว้างสูงสุด (ปรับค่าได้ตามต้องการ) */
+    margin: 0 auto;   /* จัดให้อยู่กึ่งกลางแนวนอน */
+}
+/* --- Profile Picture Upload Styles --- */
+.profile-upload-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--background-grey);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+.profile-pic-preview {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--border-color);
+}
+.profile-upload-container input[type="file"] {
+    margin-top: 5px;
+}
+.profile-upload-container small {
+    display: block;
+    color: var(--text-light);
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+/* --- How It Works Section (Premium Style) --- */
+.how-it-works-section {
+    padding: 80px 0;
+    background-color: #fcfcfc; /* สีพื้นหลังที่ดูสะอาดตา */
+}
+
+.section-title {
+    font-size: 2.8em;
+    font-weight: 700;
+    color: var(--text-dark);
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: var(--primary-color);
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.steps-container-premium {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.step-card-premium {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #eee;
+}
+
+.step-card-premium::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    opacity: 0.8;
+    transition: height 0.3s ease;
+}
+
+.step-card-premium:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.step-card-premium:hover::before {
+    height: 100%;
+    opacity: 0.1; /* ทำให้สีจางลงเมื่อ hover */
+}
+
+.step-number {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 3.5em;
+    font-weight: 800;
+    color: rgba(0, 0, 0, 0.08); /* สีจางๆ ที่มุมบนขวา */
+    line-height: 1;
+    z-index: 1;
+}
+
+.step-icon {
+    font-size: 3.5em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.step-card-premium h3 {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.step-card-premium p {
+    font-size: 1.1em;
+    color: var(--text-light);
+    line-height: 1.6;
+    position: relative;
+    z-index: 2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .section-title { font-size: 2.2em; margin-bottom: 40px; }
+    .steps-container-premium { grid-template-columns: 1fr; }
+    .step-card-premium { padding: 30px 20px; }
+    .step-icon { font-size: 3em; margin-bottom: 15px; }
+    .step-card-premium h3 { font-size: 1.5em; }
+    .step-number { font-size: 3em; top: 15px; right: 20px; }
+}
+/* --- Featured Trainers Section --- */
+.featured-trainers-section {
+    padding: 80px 0;
+    background-color: var(--background-grey);
+}
+
+.trainer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.trainer-card {
+    background-color: var(--background-light);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trainer-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.trainer-card-image-wrapper {
+    height: 250px;
+    background-color: #eee;
+}
+
+.trainer-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.trainer-card-content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.trainer-card-name {
+    font-size: 1.4em;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+    color: var(--text-dark);
+}
+
+.trainer-card-specialty {
+    font-size: 0.95em;
+    color: var(--text-light);
+    margin-bottom: 20px;
+}
+
+.trainer-card-button {
+    display: block;
+    width: 100%;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: auto;
+    transition: background-color 0.3s ease;
+}
+
+.trainer-card-button:hover {
+    background-color: var(--secondary-hover);
+}
+
+.view-all-link {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.view-all-link a {
+    font-weight: 700;
+    font-size: 1.1em;
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.view-all-link a:hover {
+    color: var(--primary-hover);
+}
+.view-all-link i {
+    margin-left: 5px;
+}
+
+/* --- Recommended Courses Section --- */
+.recommended-courses-section {
+    padding: 80px 0;
+    background-color: var(--background-light); /* สีพื้นหลังสลับกับส่วนเทรนเนอร์ */
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.rec-course-card {
+    background-color: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rec-course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.rec-course-card-header {
+    padding: 20px;
+    border-bottom: 1px dashed var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.rec-course-card-header h3 {
+    margin: 0;
+    font-size: 1.3em;
+}
+
+.rec-course-price {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: var(--secondary-color);
+    white-space: nowrap;
+    margin-left: 15px;
+}
+
+.rec-course-card-body {
+    padding: 20px;
+    flex-grow: 1;
+}
+.rec-course-card-body p { margin: 0 0 10px 0; color: var(--text-light); }
+.rec-course-card-body i { margin-right: 8px; color: var(--primary-color); }
+
+.rec-course-card-footer {
+    padding: 20px;
+    background-color: var(--background-grey);
+    margin-top: auto; /*  <-- คำสั่งสำคัญ: ดันส่วนท้ายลงไปอยู่ล่างสุดของการ์ด */
+    border-top: 1px solid var(--border-color);
+}
+
+.rec-course-card-button {
+    display: block;
+    text-align: center;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+.rec-course-card-button:hover {
+    background-color: var(--primary-hover);
+}
+
+/* --- New Customer Dashboard View --- */
+.customer-dashboard-container {
+    background-color: var(--background-grey);
+    padding: 80px 0;
+    min-height: 80vh;
+}
+.welcome-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.welcome-header h1 {
+    font-size: 2.8em;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.welcome-header p {
+    font-size: 1.2em;
+    color: var(--text-light);
+    margin-top: 0;
+}
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+}
+.dashboard-main h2, .dashboard-sidebar h2 {
+    font-size: 1.6em;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+.dashboard-sidebar h2 i {
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+.quick-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+.action-card {
+    background-color: var(--background-light);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-decoration: none;
+    color: var(--text-dark);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid var(--border-color);
+}
+.action-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border-color: var(--primary-color);
+}
+.action-icon {
+    font-size: 2.2em;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+.action-card h3 { margin: 0 0 5px 0; font-size: 1.3em; }
+.action-card p { margin: 0; color: var(--text-light); }
+.upcoming-bookings {
+    background-color: var(--background-light);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.booking-list { list-style: none; padding: 0; margin: 0; }
+.booking-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+.booking-list li:last-child { border-bottom: none; }
+.booking-info { display: flex; flex-direction: column; }
+.booking-info strong { font-weight: 500; font-size: 1.1em; }
+.booking-info span { color: var(--text-light); font-size: 0.9em; }
+.booking-date { text-align: right; color: var(--primary-color); font-weight: 700; }
+.booking-date small { font-weight: 400; color: var(--text-light); }
+.no-bookings { color: var(--text-light); text-align: center; padding: 20px; }
+.favorite-trainers { margin-top: 40px; }
+.favorite-trainers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.fav-trainer-card {
+    background-color: var(--background-light);
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--text-dark);
+    text-align: center;
+    padding: 15px;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+.fav-trainer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border-color: var(--primary-color);
+}
+.fav-trainer-card img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.fav-trainer-card span { font-weight: 500; }
+/* --- Generic Page Styles (for my_bookings, etc.) --- */
+.page-background {
+    background-color: var(--background-grey);
+}
+
+.page-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    margin-top: 120px; /* เพิ่มระยะห่างจาก Navbar ด้านบน */
+}
+
+.page-container h1 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+.page-container h1 .fas {
+    margin-right: 15px;
+    color: var(--secondary-color);
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: color 0.2s ease;
+}
+.back-link:hover {
+    color: var(--primary-color);
+}
+
+/* --- Table Styles (for admin, trainer, customer pages) --- */
+.user-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.user-table th, .user-table td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+.user-table th {
+    background-color: var(--primary-color);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+.user-table tbody tr:nth-child(even) {
+    background-color: var(--background-grey);
+}
+.user-table tbody tr:hover {
+    background-color: #e6f7ff;
+}
+.status-tag {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.85em;
+    text-transform: capitalize;
+}
+.status-confirmed { background-color: #d4edda; color: #155724; }
+.status-pending { background-color: #fff3cd; color: #856404; }
+.status-cancelled { background-color: #f8d7da; color: #721c24; }
+.status-completed { background-color: #e2e3e5; color: #383d41; }
+
+/* --- Profile Picture Upload Styles --- */
+.profile-upload-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--background-grey);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+.profile-pic-preview {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--border-color);
+}
+.profile-upload-container input[type="file"] {
+    margin-top: 5px;
+}
+.profile-upload-container small {
+    display: block;
+    color: var(--text-light);
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+/* CSS สำหรับกล่องข้อความแจ้งเตือน */
+.success-alert {
+    background-color: #d4edda; /* สีเขียวอ่อน */
+    color: #155724; /* สีเขียวเข้ม */
+    padding: 15px 20px;
+    border: 1px solid #c3e6cb;
+    border-radius: 8px;
+    margin: 20px; /* ระยะห่างจากขอบ */
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: 500;
+}
